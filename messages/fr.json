@@ -1,0 +1,484 @@
+{
+  "Meta": {
+    "title": "Setonde Carole F. Alimagnidokpo — Agronome · Entrepreneure agricole · Productrice maraîchère",
+    "description": "Setonde Carole F. Alimagnidokpo : agronome, productrice maraîchère depuis 2020 au Bénin, présidente de la coopérative AGROECO, animatrice SPG Bio et co-fondatrice de FERME NOUDEDJI.",
+    "ogAlt": "Setonde Carole F. Alimagnidokpo souriante au milieu de ses cultures, au Bénin"
+  },
+  "Nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "ferme": "FERME NOUDEDJI",
+    "journey": "Du semis à la récolte",
+    "skills": "Compétences",
+    "experience": "Parcours",
+    "projects": "Projets",
+    "harvests": "Récoltes",
+    "contact": "Contact",
+    "cv": "CV",
+    "menu": "Ouvrir le menu",
+    "close": "Fermer le menu",
+    "skipToContent": "Aller au contenu",
+    "language": "Langue",
+    "switchTo": "Read in English",
+    "mainNav": "Navigation principale"
+  },
+  "Intro": {
+    "label": "Animation d'accueil : Je sème, J'arrose, Je fait pousser et récolte",
+    "skip": "Passer",
+    "soundOn": "Activer le son",
+    "soundOff": "Couper le son",
+    "steps": [
+      "Je sème",
+      "J'arrose",
+      "Je fais pousser",
+      "Je récolte"
+    ],
+    "stepLabel": "Étape {n} sur 4",
+    "name": "Setonde Carole F. ALIMAGNIDOKPO",
+    "role": "Agronome · Entrepreneure agricole · Productrice maraîchère",
+    "discover": "Découvrez-moi",
+    "enter": "Entrer",
+    "start": "Commencer",
+    "startHint": "Une saison au champ, avec le son"
+  },
+  "Hero": {
+    "place": "Abomey-Calavi, Bénin",
+    "nameFirst": "Setonde Carole F.",
+    "nameLast": "ALIMAGNIDOKPO",
+    "role": "Agronome · Entrepreneure agricole · Productrice maraîchère",
+    "signature": "« Cultiver aujourd'hui, construire l'agriculture de demain. »",
+    "lead": "Agronome et productrice maraîchère au Bénin depuis 2020, j'accompagne les producteurs vers l'agriculture biologique et la certification participative SPG Bio, et je co-dirige l'entreprise agricole FERME NOUDEDJI.",
+    "contact": "Me contacter",
+    "cv": "Téléchargez mon CV",
+    "photoAlt": "Setonde Carole F. Alimagnidokpo sourit au milieu de rangs de légumes tuteurés, palmiers en arrière-plan",
+    "note": "chez moi, dans les rangs"
+  },
+  "About": {
+    "kicker": "À propos",
+    "title": "Une agronome qui a les mains dans la terre",
+    "paragraphs": [
+      "Titulaire d'une licence en agronomie obtenue en 2016 à l'Université Catholique de l'Afrique de l'Ouest (Unité Universitaire de Cotonou), je produis des légumes depuis 2020.",
+      "Je préside la coopérative agricole AGROECO du Bénin et j'anime la certification SPG Bio : sur le terrain, j'aide les producteurs à adopter des pratiques biologiques et agroécologiques, puis à les faire reconnaître.",
+      "Co-fondatrice de FERME NOUDEDJI, j'allie production maraîchère, accompagnement collectif et développement entrepreneurial. On me dit dynamique et organisée ; je suis surtout à l'aise pour expliquer, écouter et faire avancer un groupe."
+    ],
+    "dimensionsTitle": "Trois dimensions complémentaires",
+    "dimensions": [
+      {
+        "title": "Expertise agronomique & production",
+        "text": "Formation en agronomie (2016) et pratique quotidienne du maraîchage depuis 2020, de la pépinière à la récolte."
+      },
+      {
+        "title": "Agriculture biologique & accompagnement",
+        "text": "Présidence d'AGROECO du Bénin et animation de la certification participative SPG Bio auprès des producteurs."
+      },
+      {
+        "title": "Entrepreneuriat agricole",
+        "text": "Co-fondatrice de FERME NOUDEDJI, dédiée à la production, la valorisation et la commercialisation de produits frais."
+      }
+    ],
+    "mobilityTitle": "Partante pour des missions dans les pays francophones – en Afrique, en Europe et au Canada",
+    "mobilityText": "Exploitation agricole, agroalimentaire, coopérative, conseil ou projet agricole.",
+    "facts": [
+      {
+        "value": "2020",
+        "label": "productrice de légumes depuis"
+      },
+      {
+        "value": "2",
+        "label": "rôles d'entrepreneure : co-fondatrice de FERME NOUDEDJI et présidente de la coopérative AGROECO du Bénin"
+      },
+      {
+        "value": "20",
+        "label": "animateurs sélectionnés pour Delta Mono, dont moi"
+      },
+      {
+        "value": "4",
+        "label": "pays partenaires sur un même projet"
+      }
+    ],
+    "photoAlt": "Carole, casquette verte, arrose ses cultures au jet sous un ciel bleu",
+    "note": "l'arrosage, chaque matin"
+  },
+  "Ferme": {
+    "kicker": "Entrepreneuriat agricole",
+    "title": "FERME NOUDEDJI",
+    "roleBadge": "fondatrice",
+    "subtitle": "Production maraîchère, valorisation et commercialisation de produits agricoles",
+    "description": "FERME NOUDEDJI est l'entreprise agricole fondée par Setonde Carole. Elle développe des activités de production maraîchère, de suivi de qualité et de commercialisation de récoltes fraîches au Bénin avec le support et la collaboration de Jonathan WOODS.",
+    "contributionTitle": "Contribution entrepreneuriale",
+    "contributions": [
+      "Organisation et planification des activités de production maraîchère",
+      "Suivi de la qualité des cultures, du tri et de la valorisation des récoltes",
+      "Structuration de l'offre commerciale et relation directe avec les clients"
+    ],
+    "separationNote": "Ce portfolio présente le parcours personnel, agronomique et associatif de Carole. La boutique en ligne de FERME NOUDEDJI constitue un espace commercial distinct.",
+    "shopButton": "Visiter la boutique FERME NOUDEDJI",
+    "shopPending": "Boutique e-commerce — Bientôt",
+    "shopPendingHint": "L'adresse officielle de la boutique en ligne sera reliée ici dès sa mise en ligne définitive.",
+    "whatsappCta": "Contacter sur WhatsApp",
+    "photoAlt": "Setonde Carole F. Alimagnidokpo lors de la récolte des gombos sur la parcelle"
+  },
+  "Journey": {
+    "kicker": "Du semis à la récolte",
+    "title": "Une saison en quatre gestes",
+    "intro": "Ce que je fais chaque saison, de la graine au panier.",
+    "prev": "Étape précédente",
+    "next": "Étape suivante",
+    "steps": [
+      {
+        "title": "Semer",
+        "text": "Semences choisies, plateaux de semis préparés : tout commence en pépinière.",
+        "alts": [
+          "Sachets de semences biologiques posés sur des tiges de bambou",
+          "Plateau de semis alvéolé posé sur la terre, premières pousses",
+          "Second plateau de semis avec de jeunes plantules"
+        ]
+      },
+      {
+        "title": "Arroser",
+        "text": "L'eau au bon moment, la bonne quantité : le geste le plus quotidien du maraîchage.",
+        "alts": [
+          "Carole arrose une parcelle au jet",
+          "Parcelle de jeunes cultures sur terre rouge, ombrière au fond"
+        ]
+      },
+      {
+        "title": "Faire pousser",
+        "text": "Repiquage, suivi des plants, entretien : on observe, on ajuste, on protège.",
+        "alts": [
+          "Jeunes plants de piment serrés en pépinière",
+          "Un plant de piment repiqué en pleine terre",
+          "Épi de maïs sur pied, feuilles vertes"
+        ]
+      },
+      {
+        "title": "Récolter",
+        "text": "Cueillette, tri, valorisation : le travail d'une saison arrive au panier.",
+        "alts": [
+          "Carole penchée sur des plants de gombo pendant la récolte",
+          "Carole, casquette verte, cueille des gombos entre les grandes feuilles"
+        ]
+      }
+    ]
+  },
+  "Skills": {
+    "kicker": "Compétences",
+    "title": "Trois façons de servir la terre",
+    "families": [
+      {
+        "name": "Produire",
+        "lead": "Le champ, au quotidien.",
+        "items": [
+          "Production maraîchère et production de légumes",
+          "Suivi et entretien des cultures",
+          "Organisation des activités agricoles",
+          "Agriculture biologique et pratiques agroécologiques"
+        ]
+      },
+      {
+        "name": "Accompagner",
+        "lead": "Les producteurs, ensemble.",
+        "items": [
+          "Animation et accompagnement des producteurs",
+          "Certification participative SPG Bio",
+          "Gestion et animation d'une coopérative",
+          "Communication avec les producteurs et les partenaires",
+          "Travail en équipe"
+        ]
+      },
+      {
+        "name": "Valoriser",
+        "lead": "Du panier jusqu'au client.",
+        "items": [
+          "Commercialisation des produits agricoles",
+          "Transformation et valorisation des produits",
+          "Organisation et coordination d'activités",
+          "Outils informatiques et communication à distance"
+        ]
+      }
+    ]
+  },
+  "Experience": {
+    "kicker": "Parcours",
+    "title": "Ce qui a poussé, saison après saison",
+    "items": [
+      {
+        "role": "Fondatrice",
+        "org": "FERME NOUDEDJI",
+        "period": "En cours",
+        "place": "Bénin",
+        "tasks": [
+          "Co-direction et structuration de l'entreprise agricole",
+          "Organisation de la production maraîchère et suivi de qualité",
+          "Valorisation et commercialisation des récoltes de la ferme"
+        ]
+      },
+      {
+        "role": "Productrice de légumes",
+        "org": "Exploitation maraîchère",
+        "period": "2020 – aujourd'hui",
+        "place": "Bénin",
+        "tasks": [
+          "Production et suivi des cultures maraîchères",
+          "Organisation des activités de production",
+          "Pratiques culturales adaptées à chaque culture",
+          "Récolte, tri, valorisation et commercialisation",
+          "Transformation des produits",
+          "Gestion de l'activité maraîchère"
+        ]
+      },
+      {
+        "role": "Présidente",
+        "org": "Coopérative agricole AGROECO du Bénin",
+        "period": "En cours",
+        "place": "Bénin",
+        "tasks": [
+          "Coordination des activités de la coopérative",
+          "Animation et communication avec les membres",
+          "Organisation d'activités collectives",
+          "Accompagnement des producteurs",
+          "Valorisation et commercialisation des produits",
+          "Relations avec les partenaires du secteur"
+        ]
+      },
+      {
+        "role": "Animatrice",
+        "org": "Certification SPG Bio du Bénin",
+        "period": "En cours",
+        "place": "Bénin",
+        "tasks": [
+          "Sensibilisation et accompagnement des producteurs aux principes de l'agriculture biologique",
+          "Animation de la certification participative",
+          "Organisation des activités de terrain",
+          "Suivi des pratiques des producteurs",
+          "Sensibilisation à l'agroécologie et à la qualité"
+        ]
+      }
+    ]
+  },
+  "Projects": {
+    "kicker": "Projets internationaux",
+    "title": "Apprendre avec d'autres, adapter chez nous",
+    "horti": {
+      "tag": "Avec les Pays-Bas",
+      "title": "Horti Benin",
+      "points": [
+        "Étude de marché sur les légumes au Nord et au Sud du Bénin",
+        "Formation en horticulture hors-sol et en irrigation goutte-à-goutte",
+        "Adaptation de ces techniques aux réalités locales"
+      ],
+      "note": "goutte à goutte"
+    },
+    "climate": {
+      "tag": "Avec la coopérative",
+      "title": "Jardins adaptés aux changements climatiques",
+      "text": "Des techniques pour une production maraîchère plus résiliente face au climat, partagées entre partenaires de quatre pays.",
+      "countries": [
+        "Canada",
+        "Allemagne",
+        "Maroc",
+        "Bénin"
+      ]
+    },
+    "delta": {
+      "tag": "Enabel",
+      "title": "Projet Delta Mono",
+      "stat": "20",
+      "statLabel": "animateurs retenus dans le pool, dont moi",
+      "text": "J'accompagne les producteurs vers la certification SPG Bio et vers des pratiques agricoles durables."
+    }
+  },
+  "Certification": {
+    "kicker": "Certification",
+    "title": "Certification participative SPG Bio",
+    "roleTitle": "Rôle de Carole : animatrice SPG Bio",
+    "roleText": "Carole intervient comme animatrice de la certification participative SPG Bio : elle sensibilise les producteurs aux principes de l'agriculture biologique, accompagne la mise en œuvre de pratiques agroécologiques et assure le suivi sur le terrain.",
+    "coopTitle": "Périmètre de la coopérative AGROECO & RENABIO",
+    "coopText": "La certification s'inscrit dans le cadre du Système Participatif de Garantie (SPG) du réseau RENABIO Bénin, auprès des producteurs de la coopérative AGROECO à Ouèdo / Ahouansodja (commune d'Abomey-Calavi).",
+    "cropsLabel": "Cultures concernées par le contrôle SPG",
+    "crops": [
+      "Basilic africain",
+      "Vernonia",
+      "Grande morelle"
+    ],
+    "network": "Réseau RENABIO Bénin",
+    "how": "Le SPG est une garantie participative construite entre producteurs, consommateurs et partenaires : visites de terrain, vérification des pratiques et décision collective.",
+    "scopeNote": "Précision importante : ce contrôle SPG porte spécifiquement sur le périmètre collectif de la coopérative et les cultures listées ci-contre."
+  },
+  "Harvests": {
+    "kicker": "Récoltes & produits",
+    "title": "L'étal",
+    "intro": "Aperçu des récoltes issues de mes parcelles et des produits commercialisés par FERME NOUDEDJI.",
+    "filterAll": "Tout voir",
+    "filterPersonal": "Cultivé par Carole",
+    "filterFarm": "Commercialisé · FERME NOUDEDJI",
+    "originLabels": {
+      "personal": "Cultivé par Carole",
+      "farm": "Commercialisé · FERME NOUDEDJI"
+    },
+    "availability": "Disponible sur demande",
+    "whatsappButton": "Demander sur WhatsApp",
+    "whatsappMessage": "Bonjour Carole, je souhaite me renseigner sur la disponibilité du produit suivant : {product}.",
+    "items": [
+      {
+        "name": "Gombos",
+        "other": "Okra",
+        "origin": "personal",
+        "detail": "Cueillis jeunes et tendres, à la main.",
+        "alt": "Panier tressé rempli de gombos verts"
+      },
+      {
+        "name": "Tomates",
+        "other": "Tomatoes",
+        "origin": "personal",
+        "detail": "Récoltées à maturité, triées au panier.",
+        "alt": "Panier tressé de tomates rouges et orangées"
+      },
+      {
+        "name": "Concombres",
+        "other": "Cucumbers",
+        "origin": "personal",
+        "detail": "Alignés sur la terre, juste après la cueillette.",
+        "alt": "Concombres clairs alignés sur la terre rouge"
+      },
+      {
+        "name": "Maïs",
+        "other": "Corn",
+        "origin": "personal",
+        "detail": "Épis dorés, récoltés en fin de cycle.",
+        "alt": "Épis de maïs jaunes récoltés"
+      },
+      {
+        "name": "Persil",
+        "other": "Parsley",
+        "origin": "farm",
+        "detail": "Coupé frais pour la commercialisation en circuit court.",
+        "alt": "Grand panier de persil frisé bien vert"
+      },
+      {
+        "name": "Tomates en caisse",
+        "other": "Crated tomatoes",
+        "origin": "farm",
+        "detail": "Triées et conditionnées en caisse pour la vente.",
+        "alt": "Caisse de tomates de différentes maturités"
+      }
+    ],
+    "spgTitle": "Cultures sous contrôle SPG (RENABIO)",
+    "spgBadge": "Périmètre collectif AGROECO · SPG Bio",
+    "spg": [
+      {
+        "name": "Basilic africain",
+        "other": "African basil",
+        "detail": "Feuille aromatique, très utilisée en cuisine et en tisane."
+      },
+      {
+        "name": "Vernonia",
+        "other": "Bitter leaf",
+        "detail": "Légume-feuille amer, base de nombreuses sauces."
+      },
+      {
+        "name": "Grande morelle",
+        "other": "African nightshade",
+        "detail": "Légume-feuille traditionnel, riche et apprécié."
+      }
+    ],
+    "tapHint": "Voir la fiche produit"
+  },
+  "Info": {
+    "kicker": "Langues et informations",
+    "title": "En bref",
+    "languagesTitle": "Langues",
+    "languages": [
+      {
+        "name": "Français",
+        "level": "Courant"
+      },
+      {
+        "name": "Anglais",
+        "level": "Débutant"
+      },
+      {
+        "name": "Fon, goun, adja, mina",
+        "level": "Langues locales"
+      }
+    ],
+    "practicalTitle": "Pratique",
+    "practical": [
+      "Permis B",
+      "Mobilité Bénin → France"
+    ],
+    "interestsTitle": "Centres d'intérêt",
+    "interests": [
+      "Agriculture durable",
+      "Maraîchage",
+      "Agriculture biologique",
+      "Développement rural",
+      "Entrepreneuriat agricole",
+      "Transformation et valorisation des produits"
+    ]
+  },
+  "Cv": {
+    "kicker": "CV",
+    "title": "Tout mon parcours sur une page",
+    "text": "Formation, expériences, projets et compétences, au format PDF.",
+    "button": "Télécharger mon CV (PDF)",
+    "previewLabel": "Aperçu du CV",
+    "previewRole": "Agronome · Entrepreneure agricole · Productrice maraîchère",
+    "previewSections": [
+      "Profil",
+      "Expériences",
+      "Projets",
+      "Compétences"
+    ]
+  },
+  "Contact": {
+    "kicker": "Contact",
+    "title": "Parlons-en",
+    "lead": "Un poste, une demande de produits, un partenariat ? Écrivez-moi, je réponds personnellement.",
+    "form": {
+      "name": "Nom",
+      "email": "E-mail",
+      "phone": "Téléphone",
+      "optional": "facultatif",
+      "subject": "Objet",
+      "subjects": {
+        "job": "Emploi / recrutement",
+        "purchase": "Achat de produits",
+        "partnership": "Partenariat",
+        "other": "Autre"
+      },
+      "message": "Message",
+      "honeypot": "Ne remplissez pas ce champ",
+      "submit": "Envoyer le message",
+      "sending": "Envoi en cours…",
+      "successTitle": "Message envoyé, merci !",
+      "successText": "Je vous réponds dès que possible.",
+      "again": "Écrire un autre message",
+      "errorTitle": "L'envoi n'a pas abouti",
+      "errorText": "Réessayez dans un instant, ou écrivez-moi directement par e-mail ou WhatsApp.",
+      "rateLimited": "Trop de messages envoyés d'affilée. Réessayez dans quelques minutes.",
+      "errors": {
+        "name": "Indiquez votre nom (2 caractères minimum).",
+        "email": "Indiquez une adresse e-mail valide.",
+        "phone": "Ce numéro ne semble pas valide.",
+        "subject": "Choisissez un objet.",
+        "message": "Votre message doit faire au moins 10 caractères."
+      }
+    },
+    "direct": "Ou directement",
+    "phoneLabel": "Téléphone",
+    "whatsapp": "Écrire sur WhatsApp",
+    "emailLabel": "E-mail",
+    "locationLabel": "Localisation",
+    "location": "Abomey-Calavi, Bénin"
+  },
+  "Footer": {
+    "tagline": "Agronome · Entrepreneure agricole · Productrice maraîchère",
+    "signature": "« Cultiver aujourd'hui, construire l'agriculture de demain. »",
+    "rights": "© 2026 Setonde Carole F. Alimagnidokpo - Tous droits réservés",
+    "credit": "réalisé par ASTUS WEB STUDIO",
+    "backToTop": "Retour en haut",
+    "made": "Cultivé au Bénin",
+    "followTitle": "Suivez nous"
+  }
+}

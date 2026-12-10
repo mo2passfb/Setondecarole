@@ -1,0 +1,484 @@
+{
+  "Meta": {
+    "title": "Setonde Carole F. Alimagnidokpo — Agronomist · Agricultural entrepreneur · Market gardener",
+    "description": "Setonde Carole F. Alimagnidokpo: agronomist, vegetable grower in Benin since 2020, president of the AGROECO cooperative, SPG Bio facilitator and co-founder of FERME NOUDEDJI.",
+    "ogAlt": "Setonde Carole F. Alimagnidokpo smiling among her crops in Benin"
+  },
+  "Nav": {
+    "home": "Home",
+    "about": "About",
+    "ferme": "FERME NOUDEDJI",
+    "journey": "Seed to harvest",
+    "skills": "Skills",
+    "experience": "Experience",
+    "projects": "Projects",
+    "harvests": "Harvests",
+    "contact": "Contact",
+    "cv": "CV",
+    "menu": "Open menu",
+    "close": "Close menu",
+    "skipToContent": "Skip to content",
+    "language": "Language",
+    "switchTo": "Lire en français",
+    "mainNav": "Main navigation"
+  },
+  "Intro": {
+    "label": "Opening animation: Carole sows, waters, grows and harvests",
+    "skip": "Skip",
+    "soundOn": "Turn sound on",
+    "soundOff": "Turn sound off",
+    "steps": [
+      "I sow",
+      "I water",
+      "I grow",
+      "I harvest"
+    ],
+    "stepLabel": "Step {n} of 4",
+    "name": "Setonde Carole F. Alimagnidokpo",
+    "role": "Agronomist · Agricultural entrepreneur · Market gardener",
+    "discover": "Discover me",
+    "enter": "Enter",
+    "start": "Start",
+    "startHint": "One season in the field, with sound"
+  },
+  "Hero": {
+    "place": "Abomey-Calavi, Benin",
+    "nameFirst": "Setonde Carole F.",
+    "nameLast": "Alimagnidokpo",
+    "role": "Agronomist · Agricultural entrepreneur · Market gardener",
+    "signature": "\"Cultivating today, building tomorrow's agriculture.\"",
+    "lead": "An agronomist and market gardener in Benin since 2020, I support farmers towards organic practices and SPG Bio participatory certification, and co-lead the agricultural enterprise FERME NOUDEDJI.",
+    "contact": "Get in touch",
+    "cv": "Download my CV",
+    "photoAlt": "Setonde Carole F. Alimagnidokpo smiling among rows of staked vegetables, palm trees in the background",
+    "note": "at home, in the rows"
+  },
+  "About": {
+    "kicker": "About",
+    "title": "An agronomist with her hands in the soil",
+    "paragraphs": [
+      "I hold a bachelor's degree in agronomy (2016) from the Catholic University of West Africa, Cotonou campus, and I have been growing vegetables since 2020.",
+      "I chair the AGROECO agricultural cooperative of Benin and act as a facilitator for SPG Bio certification: in the field, I help farmers adopt organic and agroecological practices, then get them recognised.",
+      "Co-founder of FERME NOUDEDJI, I combine market-garden production, collective support and agricultural entrepreneurship. People describe me as energetic and organised; above all, I'm comfortable explaining, listening and moving a group forward."
+    ],
+    "dimensionsTitle": "Three complementary pillars",
+    "dimensions": [
+      {
+        "title": "Agronomic expertise & production",
+        "text": "Degree in agronomy (2016) and hands-on market gardening since 2020, from nursery to harvest."
+      },
+      {
+        "title": "Organic farming & farmer support",
+        "text": "Chairing AGROECO Benin and facilitating SPG Bio participatory certification with local growers."
+      },
+      {
+        "title": "Agricultural entrepreneurship",
+        "text": "Co-founder of FERME NOUDEDJI, dedicated to growing, adding value to and marketing fresh farm produce."
+      }
+    ],
+    "mobilityTitle": "Open to relocating to France",
+    "mobilityText": "Farms, food industry, cooperatives, advisory work or agricultural projects.",
+    "facts": [
+      {
+        "value": "2020",
+        "label": "growing vegetables since"
+      },
+      {
+        "value": "1",
+        "label": "cooperative chaired, AGROECO Benin"
+      },
+      {
+        "value": "20",
+        "label": "facilitators selected for Delta Mono, myself included"
+      },
+      {
+        "value": "4",
+        "label": "partner countries on a single project"
+      }
+    ],
+    "photoAlt": "Carole, in a green cap, watering her crops with a hose under a blue sky",
+    "note": "watering, every morning"
+  },
+  "Ferme": {
+    "kicker": "Agricultural entrepreneurship",
+    "title": "FERME NOUDEDJI",
+    "roleBadge": "Co-founder",
+    "subtitle": "Market gardening, value addition and commercialisation of farm produce",
+    "description": "FERME NOUDEDJI is the agricultural enterprise co-founded by Setonde Carole F. Alimagnidokpo. It focuses on vegetable production, crop quality management and marketing fresh harvests in Benin.",
+    "contributionTitle": "Entrepreneurial contribution",
+    "contributions": [
+      "Planning and organising market-garden production activities",
+      "Overseeing crop quality, sorting and post-harvest value addition",
+      "Structuring commercial supply and direct customer relationships"
+    ],
+    "separationNote": "This portfolio showcases Carole's personal agronomic, field and cooperative journey. The FERME NOUDEDJI online store is a separate commercial space.",
+    "shopButton": "Visit the FERME NOUDEDJI store",
+    "shopPending": "Online store — Official link to be configured",
+    "shopPendingHint": "The official e-commerce store address will be linked here as soon as it goes live.",
+    "whatsappCta": "Message on WhatsApp",
+    "photoAlt": "Setonde Carole F. Alimagnidokpo harvesting okra in the field"
+  },
+  "Journey": {
+    "kicker": "Seed to harvest",
+    "title": "A season in four gestures",
+    "intro": "What I do every season, from seed to basket.",
+    "prev": "Previous step",
+    "next": "Next step",
+    "steps": [
+      {
+        "title": "Sow",
+        "text": "Carefully chosen seeds and prepared seed trays: it all starts in the nursery.",
+        "alts": [
+          "Packets of organic seeds resting on bamboo poles",
+          "Seed tray on the soil with the first seedlings",
+          "A second seed tray with young seedlings"
+        ]
+      },
+      {
+        "title": "Water",
+        "text": "The right amount of water at the right time: the most everyday gesture in market gardening.",
+        "alts": [
+          "Carole watering a plot with a hose",
+          "Plot of young crops on red soil, shade netting in the background"
+        ]
+      },
+      {
+        "title": "Grow",
+        "text": "Transplanting, monitoring and tending: we observe, adjust and protect.",
+        "alts": [
+          "Young chilli plants packed together in the nursery",
+          "A chilli plant transplanted into open ground",
+          "An ear of corn on the stalk among green leaves"
+        ]
+      },
+      {
+        "title": "Harvest",
+        "text": "Picking, sorting and adding value: a whole season's work ends up in the basket.",
+        "alts": [
+          "Carole bending over okra plants during the harvest",
+          "Carole, in a green cap, picking okra among large leaves"
+        ]
+      }
+    ]
+  },
+  "Skills": {
+    "kicker": "Skills",
+    "title": "Three ways to serve the land",
+    "families": [
+      {
+        "name": "Growing",
+        "lead": "The field, day to day.",
+        "items": [
+          "Market gardening and vegetable production",
+          "Crop monitoring and maintenance",
+          "Planning farm activities",
+          "Organic farming and agroecological practices"
+        ]
+      },
+      {
+        "name": "Supporting",
+        "lead": "Farmers, together.",
+        "items": [
+          "Facilitating and supporting farmers",
+          "SPG Bio participatory certification",
+          "Running and leading a cooperative",
+          "Communicating with farmers and partners",
+          "Teamwork"
+        ]
+      },
+      {
+        "name": "Adding value",
+        "lead": "From basket to customer.",
+        "items": [
+          "Selling agricultural produce",
+          "Processing and adding value to produce",
+          "Organising and coordinating activities",
+          "Computer skills and remote communication"
+        ]
+      }
+    ]
+  },
+  "Experience": {
+    "kicker": "Experience",
+    "title": "What has grown, season after season",
+    "items": [
+      {
+        "role": "Co-founder",
+        "org": "FERME NOUDEDJI",
+        "period": "Ongoing",
+        "place": "Benin",
+        "tasks": [
+          "Co-leading and structuring the agricultural enterprise",
+          "Organising vegetable production and quality follow-up",
+          "Adding value to and selling the farm's harvests"
+        ]
+      },
+      {
+        "role": "Vegetable grower",
+        "org": "Market garden",
+        "period": "2020 – present",
+        "place": "Benin",
+        "tasks": [
+          "Growing and monitoring vegetable crops",
+          "Planning production activities",
+          "Growing practices adapted to each crop",
+          "Harvesting, sorting, adding value and selling",
+          "Processing produce",
+          "Managing the market-garden business"
+        ]
+      },
+      {
+        "role": "President",
+        "org": "AGROECO agricultural cooperative of Benin",
+        "period": "Ongoing",
+        "place": "Benin",
+        "tasks": [
+          "Coordinating the cooperative's activities",
+          "Engaging and communicating with members",
+          "Organising collective activities",
+          "Supporting farmers",
+          "Adding value to and selling produce",
+          "Building relationships with partners in the sector"
+        ]
+      },
+      {
+        "role": "Facilitator",
+        "org": "SPG Bio certification, Benin",
+        "period": "Ongoing",
+        "place": "Benin",
+        "tasks": [
+          "Raising awareness of organic farming principles and supporting farmers",
+          "Facilitating participatory certification",
+          "Organising field activities",
+          "Monitoring farmers' practices",
+          "Promoting agroecology and quality"
+        ]
+      }
+    ]
+  },
+  "Projects": {
+    "kicker": "International projects",
+    "title": "Learning with others, adapting at home",
+    "horti": {
+      "tag": "With the Netherlands",
+      "title": "Horti Benin",
+      "points": [
+        "Market study on vegetables in northern and southern Benin",
+        "Training in soilless horticulture and drip irrigation",
+        "Adapting these techniques to local conditions"
+      ],
+      "note": "drop by drop"
+    },
+    "climate": {
+      "tag": "With the cooperative",
+      "title": "Climate-adapted gardens",
+      "text": "Techniques for vegetable growing that is more resilient to climate change, shared between partners from four countries.",
+      "countries": [
+        "Canada",
+        "Germany",
+        "Morocco",
+        "Benin"
+      ]
+    },
+    "delta": {
+      "tag": "Enabel",
+      "title": "Delta Mono project",
+      "stat": "20",
+      "statLabel": "facilitators selected for the pool, myself included",
+      "text": "I support farmers towards SPG Bio certification and more sustainable farming practices."
+    }
+  },
+  "Certification": {
+    "kicker": "Certification",
+    "title": "SPG Bio Participatory Certification",
+    "roleTitle": "Carole's role: SPG Bio facilitator",
+    "roleText": "Carole serves as a facilitator for SPG Bio participatory certification: she raises awareness of organic farming principles, supports growers in adopting agroecological practices and monitors field compliance.",
+    "coopTitle": "AGROECO cooperative & RENABIO scope",
+    "coopText": "This certification operates under the Participatory Guarantee System (SPG) of the RENABIO Benin network for growers in the AGROECO cooperative in Ouèdo / Ahouansodja (Abomey-Calavi).",
+    "cropsLabel": "Crops covered by SPG inspection",
+    "crops": [
+      "African basil",
+      "Vernonia (bitter leaf)",
+      "African nightshade"
+    ],
+    "network": "RENABIO Benin network",
+    "how": "A PGS is a participatory guarantee built by farmers, consumers and partners: peer field visits, practice verification and collective decisions.",
+    "scopeNote": "Please note: this SPG inspection applies specifically to the cooperative's collective scope and the listed crops; it does not imply that all of Carole's personal production is certified organic."
+  },
+  "Harvests": {
+    "kicker": "Harvests & produce",
+    "title": "The market stall",
+    "intro": "A look at harvests grown on my plots and produce marketed with FERME NOUDEDJI.",
+    "filterAll": "All produce",
+    "filterPersonal": "Grown by Carole",
+    "filterFarm": "Marketed · FERME NOUDEDJI",
+    "originLabels": {
+      "personal": "Grown by Carole",
+      "farm": "Marketed · FERME NOUDEDJI"
+    },
+    "availability": "Available on request",
+    "whatsappButton": "Request on WhatsApp",
+    "whatsappMessage": "Hello Carole, I would like to inquire about the availability of: {product}.",
+    "items": [
+      {
+        "name": "Okra",
+        "other": "Gombos",
+        "origin": "personal",
+        "detail": "Picked young and tender, by hand.",
+        "alt": "Woven basket full of green okra"
+      },
+      {
+        "name": "Tomatoes",
+        "other": "Tomates",
+        "origin": "personal",
+        "detail": "Harvested ripe, sorted in the basket.",
+        "alt": "Woven basket of red and orange tomatoes"
+      },
+      {
+        "name": "Cucumbers",
+        "other": "Concombres",
+        "origin": "personal",
+        "detail": "Laid out on the soil right after picking.",
+        "alt": "Pale cucumbers lined up on red soil"
+      },
+      {
+        "name": "Corn",
+        "other": "Maïs",
+        "origin": "personal",
+        "detail": "Golden ears, harvested at the end of the cycle.",
+        "alt": "Harvested ears of yellow corn"
+      },
+      {
+        "name": "Parsley",
+        "other": "Persil",
+        "origin": "farm",
+        "detail": "Cut fresh for short-circuit commercialisation.",
+        "alt": "Large basket of bright green curly parsley"
+      },
+      {
+        "name": "Crated tomatoes",
+        "other": "Tomates en caisse",
+        "origin": "farm",
+        "detail": "Sorted and packed in crates for sale.",
+        "alt": "Crate of tomatoes at different stages of ripeness"
+      }
+    ],
+    "spgTitle": "Crops under SPG inspection (RENABIO)",
+    "spgBadge": "AGROECO collective scope · SPG Bio",
+    "spg": [
+      {
+        "name": "African basil",
+        "other": "Basilic africain",
+        "detail": "An aromatic leaf, widely used in cooking and herbal teas."
+      },
+      {
+        "name": "Bitter leaf",
+        "other": "Vernonia",
+        "detail": "A bitter leafy vegetable, the base of many sauces."
+      },
+      {
+        "name": "African nightshade",
+        "other": "Grande morelle",
+        "detail": "A traditional, nutritious and much-loved leafy vegetable."
+      }
+    ],
+    "tapHint": "View product details"
+  },
+  "Info": {
+    "kicker": "Languages & details",
+    "title": "In short",
+    "languagesTitle": "Languages",
+    "languages": [
+      {
+        "name": "French",
+        "level": "Fluent"
+      },
+      {
+        "name": "English",
+        "level": "Beginner"
+      },
+      {
+        "name": "Fon, Goun, Adja, Mina",
+        "level": "Local languages"
+      }
+    ],
+    "practicalTitle": "Practical",
+    "practical": [
+      "Driving licence (category B)",
+      "Mobility: Benin → France"
+    ],
+    "interestsTitle": "Interests",
+    "interests": [
+      "Sustainable agriculture",
+      "Market gardening",
+      "Organic farming",
+      "Rural development",
+      "Agricultural entrepreneurship",
+      "Processing and adding value to produce"
+    ]
+  },
+  "Cv": {
+    "kicker": "CV",
+    "title": "My whole journey on one page",
+    "text": "Education, experience, projects and skills, as a PDF (currently in French; a dedicated English version will be added later).",
+    "button": "Download my CV (PDF)",
+    "previewLabel": "CV preview",
+    "previewRole": "Agronomist · Agricultural entrepreneur · Market gardener",
+    "previewSections": [
+      "Profile",
+      "Experience",
+      "Projects",
+      "Skills"
+    ]
+  },
+  "Contact": {
+    "kicker": "Contact",
+    "title": "Let's talk",
+    "lead": "A job, a produce inquiry, a partnership? Write to me — I answer personally.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "optional": "optional",
+      "subject": "Subject",
+      "subjects": {
+        "job": "Job / recruitment",
+        "purchase": "Buying produce",
+        "partnership": "Partnership",
+        "other": "Other"
+      },
+      "message": "Message",
+      "honeypot": "Leave this field empty",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "successTitle": "Message sent, thank you!",
+      "successText": "I'll get back to you as soon as I can.",
+      "again": "Write another message",
+      "errorTitle": "The message couldn't be sent",
+      "errorText": "Please try again in a moment, or write to me directly by email or WhatsApp.",
+      "rateLimited": "Too many messages in a row. Please try again in a few minutes.",
+      "errors": {
+        "name": "Please enter your name (at least 2 characters).",
+        "email": "Please enter a valid email address.",
+        "phone": "This phone number doesn't look valid.",
+        "subject": "Please choose a subject.",
+        "message": "Your message should be at least 10 characters long."
+      }
+    },
+    "direct": "Or directly",
+    "phoneLabel": "Phone",
+    "whatsapp": "Message on WhatsApp",
+    "emailLabel": "Email",
+    "locationLabel": "Location",
+    "location": "Abomey-Calavi, Benin"
+  },
+  "Footer": {
+    "tagline": "Agronomist · Agricultural entrepreneur · Market gardener",
+    "signature": "\"Cultivating today, building tomorrow's agriculture.\"",
+    "rights": "© 2026 Setonde Carole F. Alimagnidokpo",
+    "credit": "Produced by ASTUS WEB STUDIO",
+    "backToTop": "Back to top",
+    "made": "Grown in Benin",
+    "followTitle": "Follow Us"
+  }
+}

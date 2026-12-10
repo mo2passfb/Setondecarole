@@ -1,0 +1,108 @@
+import type { Metadata, Viewport } from "next";
+import { Fraunces, DM_Sans, Caveat } from "next/font/google";
+import { notFound } from "next/navigation";
+import { hasLocale, NextIntlClientProvider } from "next-intl";
+import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
+import { routing } from "@/i18n/routing";
+import { photos } from "@/lib/photos";
+import { getSiteUrl } from "@/lib/site";
+import "../globals.css";
+
+const fraunces = Fraunces({
+  subsets: ["latin"],
+  variable: "--font-fraunces",
+  axes: ["SOFT"],
+  display: "swap",
+});
+const dmSans = DM_Sans({
+  subsets: ["latin"],
+  variable: "--font-dmsans",
+  display: "swap",
+});
+const caveat = Caveat({
+  subsets: ["latin"],
+  variable: "--font-caveat",
+  weight: ["500", "700"],
+  display: "swap",
+  preload: false,
+});
+
+const CLIENT_NAMESPACES = ["Intro", "Nav", "Journey", "Experience", "Harvests", "Contact"];
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
+export const viewport: Viewport = {
+  themeColor: "#2E6B3A",
+  width: "device-width",
+  initialScale: 1,
+};
+
+export async function generateMetadata({
+  params,
+}: LayoutProps<"/[locale]">): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Meta" });
+  return {
+    metadataBase: getSiteUrl(),
+    title: t("title"),
+    description: t("description"),
+    alternates: {
+      canonical: `/${locale}`,
+      languages: { fr: "/fr", en: "/en", "x-default": "/fr" },
+    },
+    openGraph: {
+      type: "profile",
+      title: t("title"),
+      description: t("description"),
+      url: `/${locale}`,
+      siteName: "Setonde Carole F. Alimagnidokpo",
+      locale: locale === "fr" ? "fr_FR" : "en_GB",
+      alternateLocale: locale === "fr" ? ["en_GB"] : ["fr_FR"],
+      images: [
+        {
+          url: photos.portrait.src,
+          width: photos.portrait.width,
+          height: photos.portrait.height,
+          alt: t("ogAlt"),
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: t("title"),
+      description: t("description"),
+      images: [photos.portrait.src],
+    },
+  };
+}
+
+export default async function LocaleLayout({
+  children,
+  params,
+}: LayoutProps<"/[locale]">) {
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
+  setRequestLocale(locale);
+
+  // Only the namespaces used by client components are sent to the browser.
+  const all = await getMessages();
+  const clientMessages = Object.fromEntries(
+    CLIENT_NAMESPACES.map((ns) => [ns, all[ns]]),
+  );
+
+  return (
+    <html
+      lang={locale}
+      suppressHydrationWarning
+      className={`${fraunces.variable} ${dmSans.variable} ${caveat.variable} antialiased`}
+    >
+      <body className="grain">
+        {/* Lets CSS hide scroll-reveal content only when JS will reveal it */}
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        <NextIntlClientProvider messages={clientMessages}>{children}</NextIntlClientProvider>
+      </body>
+    </html>
+  );
+}
