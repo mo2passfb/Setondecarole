@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Portfolio — Carole Alimagnidokpo
 
 Site portfolio de **Carole Alimagnidokpo, agronome & productrice maraîchère bio** (Bénin), bilingue français / anglais.
@@ -82,3 +83,7 @@ public/images, public/cv  # photos et CV PDF
 ```
 
 Pour modifier un texte, éditez uniquement `messages/fr.json` et `messages/en.json`.
+=======
+# Setondecarole
+Un parcours à la croisée de la formation agronomique, de la production maraîchère, de l’agriculture biologique et de l’accompagnement des producteurs.
+>>>>>>> b62112078f8cd270cf607d6ba22f604fa93d1dd8
