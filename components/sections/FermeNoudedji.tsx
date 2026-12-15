@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { CONTACT, photos } from "@/lib/photos";
+import { photos } from "@/lib/photos";
 import { getShopUrl } from "@/lib/site";
 import { LeafBullet } from "../ui/Illustrations";
 import { GrowReveal, Rise } from "../ui/Motion";

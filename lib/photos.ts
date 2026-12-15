@@ -14,7 +14,7 @@ import gombos from "@/public/images/recolte-gombos.jpg";
 import tomatesPanier from "@/public/images/recolte-tomates-panier.jpg";
 import tomatesCaisse from "@/public/images/recolte-tomates-caisse.jpg";
 import concombres from "@/public/images/recolte-concombres.jpg";
-import mais from "@/public/images/recolte-mais.jpg";
+import mais from "@/public/images/mais2.jpg";
 import persil from "@/public/images/recolte-persil.jpg";
 
 export const photos = {
@@ -45,7 +45,7 @@ export const journeyPhotos = [
   [gombo1, gombo2],
 ];
 
-/** Harvest stall photos, in the order of Harvests.items in messages. */
+/** Harvest photos, in the order of Harvests.items in messages. */
 export const harvestPhotos = [
   gombos,
   tomatesPanier,

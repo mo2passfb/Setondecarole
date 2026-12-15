@@ -1,0 +1,44 @@
+{
+  "sourceDirectory": "public/images/proofs-sources",
+  "outputDirectory": "public/images/proofs",
+  "format": "WebP",
+  "maxDimension": 1600,
+  "quality": 78,
+  "assets": [
+    {
+      "source": "spg-formation.jpeg",
+      "output": "spg-visite-terrain.webp",
+      "owner": "spgBio"
+    },
+    {
+      "source": "agroeco-visite.jpeg",
+      "output": "spg-reunion-producteurs.webp",
+      "owner": "spgBio"
+    },
+    {
+      "source": "horti-pepiniere.jpeg",
+      "output": "horti-formation-irrigation.webp",
+      "owner": "hortiBenin"
+    },
+    {
+      "source": "horti-techniques.jpeg",
+      "output": "horti-culture-hors-sol.webp",
+      "owner": "hortiBenin"
+    },
+    {
+      "source": "delta-formation.jpeg",
+      "output": "delta-mono-formation.webp",
+      "owner": "deltaMono"
+    },
+    {
+      "source": "delta-terrain.jpeg",
+      "output": "delta-mono-accompagnement.webp",
+      "owner": "deltaMono"
+    },
+    {
+      "source": "ferme-cultures.jpeg",
+      "output": "ferme-noudedji-cultures.webp",
+      "owner": "fermeNoudedji"
+    }
+  ]
+}

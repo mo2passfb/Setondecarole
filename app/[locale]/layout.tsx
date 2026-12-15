@@ -27,7 +27,7 @@ const caveat = Caveat({
   preload: false,
 });
 
-const CLIENT_NAMESPACES = ["Intro", "Nav", "Journey", "Experience", "Harvests", "Contact"];
+const CLIENT_NAMESPACES = ["Intro", "Nav", "Journey", "Experience", "Harvests", "Contact", "Proofs"];
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -99,8 +99,19 @@ export default async function LocaleLayout({
       className={`${fraunces.variable} ${dmSans.variable} ${caveat.variable} antialiased`}
     >
       <body className="grain">
+        {/* Opening animation is skipped on repeat visits (see SEEN_KEY in Intro.tsx).
+            A hidden copy of the page must stay in the layout for hydration, so the
+            inline script hides it until the client picks it up: no flash, and no
+            accessibility tree with a duplicate header in the meantime. */}
+        <style>{`html[data-intro-pending] body { visibility: hidden }`}</style>
         {/* Lets CSS hide scroll-reveal content only when JS will reveal it */}
-        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{if(localStorage.getItem('intro-seen')==='1'&&!new URLSearchParams(location.search).has('introAt')){document.documentElement.dataset.introPending=''}}catch(e){}" +
+              "document.documentElement.classList.add('js')",
+          }}
+        />
         <NextIntlClientProvider messages={clientMessages}>{children}</NextIntlClientProvider>
       </body>
     </html>

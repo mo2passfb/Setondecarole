@@ -198,6 +198,16 @@
       }
     ]
   },
+  "Proofs": {
+    "button": "View evidence ({count})",
+    "eyebrow": "Supporting evidence · {count}",
+    "galleryLabel": "Field evidence gallery",
+    "close": "Close evidence",
+    "previous": "Previous evidence",
+    "next": "Next evidence",
+    "enlarge": "Open full size",
+    "backToGrid": "Back to evidence"
+  },
   "Experience": {
     "kicker": "Experience",
     "title": "What has grown, season after season",
@@ -243,6 +253,7 @@
       },
       {
         "role": "Facilitator",
+        "proofId": "spgBio",
         "org": "SPG Bio certification, Benin",
         "period": "Ongoing",
         "place": "Benin",
@@ -267,7 +278,8 @@
         "Training in soilless horticulture and drip irrigation",
         "Adapting these techniques to local conditions"
       ],
-      "note": "drop by drop"
+      "note": "drop by drop",
+      "proofId": "hortiBenin"
     },
     "climate": {
       "tag": "With the cooperative",
@@ -282,6 +294,7 @@
     },
     "delta": {
       "tag": "Enabel",
+      "proofId": "deltaMono",
       "title": "Delta Mono project",
       "stat": "20",
       "statLabel": "facilitators selected for the pool, myself included",
@@ -306,60 +319,38 @@
     "scopeNote": "Please note: this SPG inspection applies specifically to the cooperative's collective scope and the listed crops; it does not imply that all of Carole's personal production is certified organic."
   },
   "Harvests": {
-    "kicker": "Harvests & produce",
-    "title": "The market stall",
-    "intro": "A look at harvests grown on my plots and produce marketed with FERME NOUDEDJI.",
-    "filterAll": "All produce",
-    "filterPersonal": "Grown by Carole",
-    "filterFarm": "Marketed · FERME NOUDEDJI",
-    "originLabels": {
-      "personal": "Grown by Carole",
-      "farm": "Marketed · FERME NOUDEDJI"
-    },
-    "availability": "Available on request",
-    "whatsappButton": "Request on WhatsApp",
-    "whatsappMessage": "Hello Carole, I would like to inquire about the availability of: {product}.",
+    "kicker": "In the field",
+    "title": "Field work",
+    "intro": "A look at what I grow and harvest, season after season, on my plots in Benin.",
     "items": [
       {
         "name": "Okra",
         "other": "Gombos",
-        "origin": "personal",
-        "detail": "Picked young and tender, by hand.",
         "alt": "Woven basket full of green okra"
       },
       {
         "name": "Tomatoes",
         "other": "Tomates",
-        "origin": "personal",
-        "detail": "Harvested ripe, sorted in the basket.",
         "alt": "Woven basket of red and orange tomatoes"
       },
       {
         "name": "Cucumbers",
         "other": "Concombres",
-        "origin": "personal",
-        "detail": "Laid out on the soil right after picking.",
         "alt": "Pale cucumbers lined up on red soil"
       },
       {
         "name": "Corn",
         "other": "Maïs",
-        "origin": "personal",
-        "detail": "Golden ears, harvested at the end of the cycle.",
         "alt": "Harvested ears of yellow corn"
       },
       {
         "name": "Parsley",
         "other": "Persil",
-        "origin": "farm",
-        "detail": "Cut fresh for short-circuit commercialisation.",
         "alt": "Large basket of bright green curly parsley"
       },
       {
         "name": "Crated tomatoes",
         "other": "Tomates en caisse",
-        "origin": "farm",
-        "detail": "Sorted and packed in crates for sale.",
         "alt": "Crate of tomatoes at different stages of ripeness"
       }
     ],
@@ -381,8 +372,7 @@
         "other": "Grande morelle",
         "detail": "A traditional, nutritious and much-loved leafy vegetable."
       }
-    ],
-    "tapHint": "View product details"
+    ]
   },
   "Info": {
     "kicker": "Languages & details",

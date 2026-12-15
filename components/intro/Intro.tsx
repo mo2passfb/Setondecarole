@@ -32,6 +32,24 @@ type Phase = "waiting" | "playing" | "ended" | "leaving" | "gone";
 const DURATION = 8;
 const SPEED = SCENE_END / DURATION;
 const SOUND_KEY = "intro-sound";
+/** Set once the visitor has been through the opening once; later visits skip it. */
+const SEEN_KEY = "intro-seen";
+
+function hasSeenIntro() {
+  try {
+    return window.localStorage.getItem(SEEN_KEY) === "1";
+  } catch {
+    return false; // storage blocked: play it every time
+  }
+}
+
+function rememberIntro() {
+  try {
+    window.localStorage.setItem(SEEN_KEY, "1");
+  } catch {
+    // storage blocked: nothing to remember
+  }
+}
 
 const VIEWBOX = {
   wide: "240 205 1120 700",
@@ -53,8 +71,12 @@ export default function Intro() {
   const reduced = useReducedMotion() ?? false;
 
   const time = useMotionValue(0);
+  const visited = useRef(false);
   // Clock for small idle motions (breathing, swaying); stops with the story.
   const idle = useMotionValue(0);
+  // Repeat visits: no story at all. The server renders the start screen, the mount
+  // effect below drops it straight away (the layout's inline script already hides
+  // the page, so nothing is painted until then).
   const [phase, setPhase] = useState<Phase>("waiting");
   const [step, setStep] = useState(0);
   const [viewBox, setViewBox] = useState(VIEWBOX.wide);
@@ -70,6 +92,18 @@ export default function Intro() {
     return () => window.removeEventListener("resize", update);
   }, []);
 
+  // Repeat visits: the story is not replayed, we land on the site directly.
+  useEffect(() => {
+    const alreadySeen = hasSeenIntro();
+    const replay =
+      process.env.NODE_ENV !== "production" &&
+      new URLSearchParams(window.location.search).has("introAt");
+    visited.current = alreadySeen && !replay;
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    if (alreadySeen && !replay) setPhase("gone");
+    delete document.documentElement.dataset.introPending;
+  }, []);
+
   // Reduced motion: go straight to the finished picture.
   useEffect(() => {
     // Jumping the clock also flips the phase (see the time listener below).
@@ -77,10 +111,16 @@ export default function Intro() {
   }, [reduced, time]);
 
   // While the intro is up, the page behind it is inert and does not scroll.
+  // Neither does the page while the inline script waits for us on a repeat visit.
   useEffect(() => {
     const site = document.getElementById("site");
     const html = document.documentElement;
-    if (phase === "gone") {
+    // Dev only: ?introAt=4.2 replays the story on a site already visited; the
+    // inline script only hides the page, never the intro itself.
+    const forcePlay =
+      process.env.NODE_ENV !== "production" &&
+      new URLSearchParams(window.location.search).has("introAt");
+    if (phase === "gone" && !forcePlay) {
       site?.removeAttribute("inert");
       html.style.overflow = "";
       html.dataset.intro = "done";
@@ -134,9 +174,12 @@ export default function Intro() {
   const [soundOn, setSoundOn] = useState(true);
   const [audible, setAudible] = useState(false);
   const soundRef = useRef(true);
-  const tryUnlock = useCallback(async () => {
-    if (!soundRef.current) return;
-    setAudible(await unlock());
+  const tryUnlock = useCallback(async (): Promise<boolean> => {
+    // The opening was already seen once: no story, no sound, nothing to unlock.
+    if (visited.current || !soundRef.current) return false;
+    const ok = await unlock();
+    setAudible(ok);
+    return ok;
   }, []);
   useEffect(() => {
     const saved = window.localStorage.getItem(SOUND_KEY) !== "off";
@@ -173,7 +216,7 @@ export default function Intro() {
     setPhase("playing");
   }, [tryUnlock]);
   useEffect(() => {
-    if (phase === "waiting") startRef.current?.focus({ preventScroll: true });
+    if (phase === "waiting" && !visited.current) startRef.current?.focus({ preventScroll: true });
   }, [phase]);
 
   const prevTime = useRef(0);
@@ -195,8 +238,15 @@ export default function Intro() {
     }
   }, [phase]);
 
+  // Mark the opening as seen once it is over or skipped, so a reload later on
+  // does not replay it.
+  useEffect(() => {
+    if (phase === "ended" || phase === "leaving") rememberIntro();
+  }, [phase]);
+
   const leave = useCallback(() => {
     if (phase === "leaving" || phase === "gone") return;
+    rememberIntro();
     if (reduced) {
       setPhase("gone");
       return;
@@ -207,6 +257,7 @@ export default function Intro() {
 
   const onCovered = useCallback(() => setSceneHidden(true), []);
   const onDone = useCallback(() => {
+    rememberIntro();
     setPhase("gone");
     requestAnimationFrame(() => {
       window.scrollTo(0, 0);
@@ -222,6 +273,9 @@ export default function Intro() {
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [leave]);
+
+  // The page is hidden by the layout's inline script until the mount effect
+  // above ran (see "Repeat visits").
 
   const soften = useTransform(time, (v) => interp(v, [SCENE_END, INTRO_END], [0, 1]));
   const zoom = useTransform(time, (v) => interp(v, [SCENE_END, INTRO_END], [1, 1.04]));

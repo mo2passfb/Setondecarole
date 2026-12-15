@@ -3,8 +3,10 @@
 import { motion, useScroll, useSpring, useReducedMotion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { useRef } from "react";
+import { EvidenceButton } from "../ui/ProofGallery";
+import { PROOFS, type ProofId } from "@/lib/proofs";
 
-type Item = { role: string; org: string; period: string; place: string; tasks: string[] };
+type Item = { role: string; org: string; period: string; place: string; tasks: string[]; proofId?: ProofId };
 
 function LeafNode({ side }: { side: "left" | "right" }) {
   return (
@@ -50,6 +52,7 @@ export default function Experience() {
 
           {items.map((item, i) => {
             const right = i % 2 === 0;
+            const proofCount = item.proofId ? PROOFS[item.proofId].media.length : 0;
             return (
               <li key={item.role} className="relative grid pb-16 pl-14 last:pb-0 lg:grid-cols-2 lg:gap-24 lg:pl-0 lg:pb-24">
                 {/* leaf on the stem */}
@@ -98,6 +101,11 @@ export default function Experience() {
                       </motion.li>
                     ))}
                   </ul>
+                  {item.proofId && proofCount > 0 && (
+                    <motion.div variants={part()} className={`mt-6 ${right ? "" : "lg:text-right"}`}>
+                      <EvidenceButton proofId={item.proofId} count={proofCount} />
+                    </motion.div>
+                  )}
                 </motion.div>
               </li>
             );

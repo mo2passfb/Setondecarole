@@ -217,3 +217,59 @@
   .cloud { animation: none; transform: translate3d(var(--still, 20vw), 0, 0); }
 }
 
+
+/* Evidence dialog backdrop: soften and slightly zoom the site while keeping
+   dialogs (which live in the browser top layer) crisp and fully interactive. */
+#site {
+  transition: filter 320ms var(--ease-organic), transform 320ms var(--ease-organic);
+  transform-origin: center center;
+}
+#site.proof-background-active {
+  filter: blur(4px) saturate(0.82);
+  transform: scale(0.985);
+}
+
+/* Centered, continuously looping proof carousel. It pauses on hover/focus so
+   the visitor can inspect or select a card; touch devices can swipe naturally. */
+.proof-marquee {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+}
+.proof-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: proof-marquee-scroll 28s linear infinite;
+}
+.proof-marquee-group {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: stretch;
+  gap: 1rem;
+  padding: 0 0.5rem;
+}
+.proof-marquee-item {
+  width: min(72vw, 22rem);
+  flex: 0 0 auto;
+}
+.proof-card {
+  transition: transform 300ms var(--ease-organic), filter 300ms var(--ease-organic);
+}
+.proof-marquee:hover .proof-marquee-track,
+.proof-marquee:focus-within .proof-marquee-track {
+  animation-play-state: paused;
+}
+.proof-marquee:hover .proof-card:not(:hover),
+.proof-marquee:focus-within .proof-card:not(:focus-visible) {
+  filter: blur(1.5px);
+  transform: scale(0.96);
+}
+@keyframes proof-marquee-scroll {
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .proof-marquee-track { animation: none; }
+  .proof-marquee-group[aria-hidden="true"] { display: none; }
+  #site { transition: none; }
+  #site.proof-background-active { filter: none; transform: none; }
+}

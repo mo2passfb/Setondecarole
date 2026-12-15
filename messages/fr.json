@@ -1,7 +1,7 @@
 {
   "Meta": {
-    "title": "Setonde Carole F. Alimagnidokpo — Agronome · Entrepreneure agricole · Productrice maraîchère",
-    "description": "Setonde Carole F. Alimagnidokpo : agronome, productrice maraîchère depuis 2020 au Bénin, présidente de la coopérative AGROECO, animatrice SPG Bio et co-fondatrice de FERME NOUDEDJI.",
+    "title": "Setonde Carole F. Alimagnidokpo — Agronome · Entrepreneure agricole · Productrice maraîchère · Agriculture biologique · Animation agricole",
+    "description": "Setonde Carole F. Alimagnidokpo : agronome, productrice maraîchère depuis 2020 au Bénin, présidente de la coopérative AGROECO, animatrice SPG Bio et fondatrice de FERME NOUDEDJI. Disponible pour une mobilité professionnelle en France.",
     "ogAlt": "Setonde Carole F. Alimagnidokpo souriante au milieu de ses cultures, au Bénin"
   },
   "Nav": {
@@ -23,7 +23,7 @@
     "mainNav": "Navigation principale"
   },
   "Intro": {
-    "label": "Animation d'accueil : Je sème, J'arrose, Je fait pousser et récolte",
+    "label": "Animation d'accueil : Je sème, J'arrose, Je fais pousser et récolte",
     "skip": "Passer",
     "soundOn": "Activer le son",
     "soundOff": "Couper le son",
@@ -35,7 +35,7 @@
     ],
     "stepLabel": "Étape {n} sur 4",
     "name": "Setonde Carole F. ALIMAGNIDOKPO",
-    "role": "Agronome · Entrepreneure agricole · Productrice maraîchère",
+    "role": "Agronome · Entrepreneure agricole · Productrice maraîchère · Animation agricole",
     "discover": "Découvrez-moi",
     "enter": "Entrer",
     "start": "Commencer",
@@ -45,13 +45,13 @@
     "place": "Abomey-Calavi, Bénin",
     "nameFirst": "Setonde Carole F.",
     "nameLast": "ALIMAGNIDOKPO",
-    "role": "Agronome · Entrepreneure agricole · Productrice maraîchère",
+    "role": "Agronome · Entrepreneure agricole · Productrice maraîchère · Agriculture biologique · Animation agricole",
     "signature": "« Cultiver aujourd'hui, construire l'agriculture de demain. »",
-    "lead": "Agronome et productrice maraîchère au Bénin depuis 2020, j'accompagne les producteurs vers l'agriculture biologique et la certification participative SPG Bio, et je co-dirige l'entreprise agricole FERME NOUDEDJI.",
+    "lead": "Agronome de formation et productrice de légumes depuis 2020 au Bénin, je préside la coopérative AGROECO et j'accompagne les producteurs vers l'agriculture biologique et la certification participative SPG Bio.",
     "contact": "Me contacter",
-    "cv": "Téléchargez mon CV",
+    "cv": "Télécharger mon CV",
     "photoAlt": "Setonde Carole F. Alimagnidokpo sourit au milieu de rangs de légumes tuteurés, palmiers en arrière-plan",
-    "note": "chez moi, dans les rangs"
+    "note": "sur le terrain, au Bénin"
   },
   "About": {
     "kicker": "À propos",
@@ -73,7 +73,7 @@
       },
       {
         "title": "Entrepreneuriat agricole",
-        "text": "Co-fondatrice de FERME NOUDEDJI, dédiée à la production, la valorisation et la commercialisation de produits frais."
+        "text": "Fondatrice de FERME NOUDEDJI, dédiée à la production, la valorisation et la commercialisation de produits frais."
       }
     ],
     "mobilityTitle": "Partante pour des missions dans les pays francophones – en Afrique, en Europe et au Canada",
@@ -84,7 +84,7 @@
         "label": "productrice de légumes depuis"
       },
       {
-        "value": "2",
+        "value": "",
         "label": "rôles d'entrepreneure : co-fondatrice de FERME NOUDEDJI et présidente de la coopérative AGROECO du Bénin"
       },
       {
@@ -97,7 +97,7 @@
       }
     ],
     "photoAlt": "Carole, casquette verte, arrose ses cultures au jet sous un ciel bleu",
-    "note": "l'arrosage, chaque matin"
+    "note": "le suivi des cultures"
   },
   "Ferme": {
     "kicker": "Entrepreneuriat agricole",
@@ -198,6 +198,16 @@
       }
     ]
   },
+  "Proofs": {
+    "button": "Voir les preuves ({count})",
+    "eyebrow": "Éléments justificatifs · {count}",
+    "galleryLabel": "Galerie des preuves terrain",
+    "close": "Fermer les preuves",
+    "previous": "Preuve précédente",
+    "next": "Preuve suivante",
+    "enlarge": "Ouvrir en grand",
+    "backToGrid": "Retour aux preuves"
+  },
   "Experience": {
     "kicker": "Parcours",
     "title": "Ce qui a poussé, saison après saison",
@@ -243,6 +253,7 @@
       },
       {
         "role": "Animatrice",
+        "proofId": "spgBio",
         "org": "Certification SPG Bio du Bénin",
         "period": "En cours",
         "place": "Bénin",
@@ -267,7 +278,8 @@
         "Formation en horticulture hors-sol et en irrigation goutte-à-goutte",
         "Adaptation de ces techniques aux réalités locales"
       ],
-      "note": "goutte à goutte"
+      "note": "goutte à goutte",
+      "proofId": "hortiBenin"
     },
     "climate": {
       "tag": "Avec la coopérative",
@@ -282,6 +294,7 @@
     },
     "delta": {
       "tag": "Enabel",
+      "proofId": "deltaMono",
       "title": "Projet Delta Mono",
       "stat": "20",
       "statLabel": "animateurs retenus dans le pool, dont moi",
@@ -306,60 +319,38 @@
     "scopeNote": "Précision importante : ce contrôle SPG porte spécifiquement sur le périmètre collectif de la coopérative et les cultures listées ci-contre."
   },
   "Harvests": {
-    "kicker": "Récoltes & produits",
-    "title": "L'étal",
-    "intro": "Aperçu des récoltes issues de mes parcelles et des produits commercialisés par FERME NOUDEDJI.",
-    "filterAll": "Tout voir",
-    "filterPersonal": "Cultivé par Carole",
-    "filterFarm": "Commercialisé · FERME NOUDEDJI",
-    "originLabels": {
-      "personal": "Cultivé par Carole",
-      "farm": "Commercialisé · FERME NOUDEDJI"
-    },
-    "availability": "Disponible sur demande",
-    "whatsappButton": "Demander sur WhatsApp",
-    "whatsappMessage": "Bonjour Carole, je souhaite me renseigner sur la disponibilité du produit suivant : {product}.",
+    "kicker": "Sur le terrain",
+    "title": "Réalisations de terrain",
+    "intro": "Un aperçu de ce que je cultive et récolte, saison après saison, sur mes parcelles au Bénin.",
     "items": [
       {
         "name": "Gombos",
         "other": "Okra",
-        "origin": "personal",
-        "detail": "Cueillis jeunes et tendres, à la main.",
         "alt": "Panier tressé rempli de gombos verts"
       },
       {
         "name": "Tomates",
         "other": "Tomatoes",
-        "origin": "personal",
-        "detail": "Récoltées à maturité, triées au panier.",
         "alt": "Panier tressé de tomates rouges et orangées"
       },
       {
         "name": "Concombres",
         "other": "Cucumbers",
-        "origin": "personal",
-        "detail": "Alignés sur la terre, juste après la cueillette.",
         "alt": "Concombres clairs alignés sur la terre rouge"
       },
       {
         "name": "Maïs",
         "other": "Corn",
-        "origin": "personal",
-        "detail": "Épis dorés, récoltés en fin de cycle.",
         "alt": "Épis de maïs jaunes récoltés"
       },
       {
         "name": "Persil",
         "other": "Parsley",
-        "origin": "farm",
-        "detail": "Coupé frais pour la commercialisation en circuit court.",
         "alt": "Grand panier de persil frisé bien vert"
       },
       {
         "name": "Tomates en caisse",
         "other": "Crated tomatoes",
-        "origin": "farm",
-        "detail": "Triées et conditionnées en caisse pour la vente.",
         "alt": "Caisse de tomates de différentes maturités"
       }
     ],
@@ -381,8 +372,7 @@
         "other": "African nightshade",
         "detail": "Légume-feuille traditionnel, riche et apprécié."
       }
-    ],
-    "tapHint": "Voir la fiche produit"
+    ]
   },
   "Info": {
     "kicker": "Langues et informations",
@@ -405,7 +395,7 @@
     "practicalTitle": "Pratique",
     "practical": [
       "Permis B",
-      "Mobilité Bénin → France"
+      "Mobilité Bénin → France ou Pays francophones"
     ],
     "interestsTitle": "Centres d'intérêt",
     "interests": [
@@ -434,7 +424,7 @@
   "Contact": {
     "kicker": "Contact",
     "title": "Parlons-en",
-    "lead": "Un poste, une demande de produits, un partenariat ? Écrivez-moi, je réponds personnellement.",
+    "lead": "Un poste, une demande de produits, une mission, un partenariat ? Écrivez-moi, je réponds personnellement.",
     "form": {
       "name": "Nom",
       "email": "E-mail",
@@ -479,6 +469,6 @@
     "credit": "réalisé par ASTUS WEB STUDIO",
     "backToTop": "Retour en haut",
     "made": "Cultivé au Bénin",
-    "followTitle": "Suivez nous"
+    "followTitle": "Suivez-nous"
   }
 }

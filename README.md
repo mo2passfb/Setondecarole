@@ -30,7 +30,9 @@ npm run build
 npm start
 ```
 
-Astuce de développement : `http://localhost:3000/fr?introAt=4.2` fige l'animation d'accueil sur la seconde 4,2 (désactivé en production). La touche Échap ou le lien « Passer » saute l'intro.
+Astuce de développement : `http://localhost:3000/fr?introAt=4.2` fige l'animation d'accueil sur la seconde 4,2 (désactivé en production) et la rejoue même si elle a déjà été vue. La touche Échap ou le lien « Passer » saute l'intro.
+
+L'animation d'accueil ne joue qu'une fois : une fois terminée ou passée, le navigateur la retient (`localStorage: intro-seen`) et les visites suivantes arrivent directement sur le site. Pour la revoir, vider le stockage du site ou relancer un `localStorage.removeItem('intro-seen')` dans la console.
 
 ## Variables d'environnement
 
@@ -87,3 +89,11 @@ Pour modifier un texte, éditez uniquement `messages/fr.json` et `messages/en.js
 # Setondecarole
 Un parcours à la croisée de la formation agronomique, de la production maraîchère, de l’agriculture biologique et de l’accompagnement des producteurs.
 >>>>>>> b62112078f8cd270cf607d6ba22f604fa93d1dd8
+
+## Ajouter des preuves visuelles
+1. Préparez des photos WebP optimisées (max. 1600 px, qualité ~78) dans `public/images/proofs/` ; gardez les fichiers source hors du dossier livré si vous préférez.
+2. Ajoutez chaque média (chemin, alt et légende français/anglais) dans `lib/proofs.ts` dans la collection concernée (`spgBio`, `hortiBenin`, `deltaMono`, ou un nouvel identifiant).
+3. Pour un nouvel élément, ajoutez son `proofId` dans `messages/fr.json` et `messages/en.json`, puis activez le bouton sur sa carte via `EvidenceButton` et le nombre d’images défini dans `PROOFS`.
+4. Vérifiez que chaque chemin `.webp` correspond au fichier déployé ; validez les textes/accessibilités et lancez `npm run lint` puis `npm run build`.
+
+**État des preuves médias dans cette branche :** les visuels présents ont été copiés dans `public/images/proofs/` sous forme JPEG et WebP quand une version WebP a pu être optimisée. Les entrées `.webp` absentes de ce dossier doivent être exportées avant le déploiement ; `dev/proofs-images-manifest.json` liste les noms source/destination attendus. Le dialogue ne référence les images qu'à l'ouverture, et un chargement d'image intervient à la sélection ou via le `loading="lazy"` de la grille.

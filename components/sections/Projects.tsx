@@ -1,4 +1,6 @@
 import { useTranslations } from "next-intl";
+import { EvidenceButton } from "../ui/ProofGallery";
+import { PROOFS } from "@/lib/proofs";
 import { DripLine } from "../ui/Illustrations";
 import { Rise } from "../ui/Motion";
 
@@ -39,6 +41,9 @@ export default function Projects() {
               <p className="absolute -top-2 right-0 rotate-[-4deg] font-hand text-2xl text-sky sm:right-10">
                 {t("horti.note")}
               </p>
+            </div>
+            <div className="mt-6">
+              <EvidenceButton proofId="hortiBenin" count={PROOFS.hortiBenin.media.length} />
             </div>
           </Rise>
 
@@ -102,6 +107,9 @@ export default function Projects() {
               <p className="inline-flex rounded-full bg-cream/15 px-3 py-1 text-sm font-medium">{t("delta.tag")}</p>
               <h3 className="mt-4 font-serif text-h3">{t("delta.title")}</h3>
               <p className="mt-3 max-w-2xl text-lg leading-relaxed text-cream/90">{t("delta.text")}</p>
+              <div className="mt-6">
+                <EvidenceButton proofId="deltaMono" count={PROOFS.deltaMono.media.length} />
+              </div>
             </div>
             <svg viewBox="0 0 200 60" className="pointer-events-none absolute -bottom-2 right-6 hidden h-16 w-52 lg:block" aria-hidden>
               <path d="M0 40 Q100 28 200 40 L200 60 L0 60 Z" fill="#6E3420" />
