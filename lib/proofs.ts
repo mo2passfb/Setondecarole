@@ -29,14 +29,25 @@ export const PROOFS = {
     },
     media: [
       {
-        src: "/images/proofs/spg-visite-terrain.webp",
+        src: "/images/proofs/spg-visite-terrain.jpeg",
         alt: {
           fr: "Photo des animateurs SPG Bio",
           en: "Photo of the SPG Bio facilitators",
         },
         caption: {
-          fr: "Abomey-Calavi · Bénin — Visite de terrain et observation des pratiques",
-          en: "Abomey-Calavi · Benin — Field visit and review of growing practices",
+          fr: "Abomey-Calavi · Bénin ",
+          en: "Abomey-Calavi · Benin ",
+        },
+      },
+       {
+        src: "/images/proofs/spg-formation.jpeg",
+        alt: {
+          fr: "Photo de ma présentation SPG Bio",
+          en: "Photo of my SPG Bio presentation",
+        },
+        caption: {
+          fr: "Bénin — soutenance de ma formation d'animatrice SPG Bio",
+          en: "Benin — Presentation of my SPG Bio facilitation training",
         },
       },
       {
@@ -61,6 +72,17 @@ export const PROOFS = {
     media: [
       {
         src: "/images/proofs/horti-formation-irrigation.webp",
+        alt: {
+          fr: "Démonstration d'un dispositif d'irrigation goutte-à-goutte lors d'une formation",
+          en: "Demonstration of a drip-irrigation setup during a training session",
+        },
+        caption: {
+          fr: "Bénin — Formation pratique à l'irrigation goutte-à-goutte",
+          en: "Benin — Practical training in drip irrigation",
+        },
+      },
+      {
+        src: "/images/proofs/horti-techniques.jpeg",
         alt: {
           fr: "Démonstration d'un dispositif d'irrigation goutte-à-goutte lors d'une formation",
           en: "Demonstration of a drip-irrigation setup during a training session",
