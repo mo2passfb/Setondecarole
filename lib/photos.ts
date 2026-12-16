@@ -1,6 +1,7 @@
 // Static imports give next/image the intrinsic size and a blur placeholder.
 // `arrosage` is also the public Open Graph/Twitter share image.
 import arrosage from "@/public/images/carole-arrosage.jpg";
+import me from "@/public/images/carole/carole-portrait-champ.avif";
 import carole from "@/public/images/carole-2.webp";
 import gombo1 from "@/public/images/carole-recolte-gombo-1.jpg";
 import gombo2 from "@/public/images/recolte-persil.jpg";
@@ -19,7 +20,7 @@ import mais from "@/public/images/mais2.jpg";
 import persil from "@/public/images/recolte-persil.jpg";
 
 export const photos = {
-  portrait: arrosage,
+  portrait: me,
   arrosage,
   carole,
   gombo1,
