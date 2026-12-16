@@ -59,16 +59,16 @@
     "paragraphs": [
       "Titulaire d'une licence en agronomie obtenue en 2016 à l'Université Catholique de l'Afrique de l'Ouest (Unité Universitaire de Cotonou), je produis des légumes depuis 2020.",
       "Je préside la coopérative agricole AGROECO du Bénin et j'anime la certification SPG Bio : sur le terrain, j'aide les producteurs à adopter des pratiques biologiques et agroécologiques, puis à les faire reconnaître.",
-      "Co-fondatrice de FERME NOUDEDJI, j'allie production maraîchère, accompagnement collectif et développement entrepreneurial. On me dit dynamique et organisée ; je suis surtout à l'aise pour expliquer, écouter et faire avancer un groupe."
+      "Fondatrice de FERME NOUDEDJI, j'allie production maraîchère, accompagnement collectif et développement entrepreneurial. On me dit dynamique et organisée ; je suis surtout à l'aise pour expliquer, écouter et faire avancer un groupe."
     ],
     "dimensionsTitle": "Trois dimensions complémentaires",
     "dimensions": [
       {
-        "title": "Expertise agronomique & production",
+        "title": "Expertise agronomique et production",
         "text": "Formation en agronomie (2016) et pratique quotidienne du maraîchage depuis 2020, de la pépinière à la récolte."
       },
       {
-        "title": "Agriculture biologique & accompagnement",
+        "title": "Agriculture biologique et accompagnement",
         "text": "Présidence d'AGROECO du Bénin et animation de la certification participative SPG Bio auprès des producteurs."
       },
       {
@@ -84,16 +84,16 @@
         "label": "productrice de légumes depuis"
       },
       {
-        "value": "",
-        "label": "rôles d'entrepreneure : co-fondatrice de FERME NOUDEDJI et présidente de la coopérative AGROECO du Bénin"
+        "value": "2",
+        "label": "rôles : co-fondatrice de FERME NOUDEDJI et présidente de la coopérative AGROECO du Bénin"
       },
       {
         "value": "20",
-        "label": "animateurs sélectionnés pour Delta Mono, dont moi"
+        "label": "animateurs et agriculteurs formés"
       },
       {
         "value": "4",
-        "label": "pays partenaires sur un même projet"
+        "label": "pays sur un même projet (Bénin, Canada, Allemagne, Maroc)"
       }
     ],
     "photoAlt": "Carole, casquette verte, arrose ses cultures au jet sous un ciel bleu",
@@ -104,7 +104,7 @@
     "title": "FERME NOUDEDJI",
     "roleBadge": "fondatrice",
     "subtitle": "Production maraîchère, valorisation et commercialisation de produits agricoles",
-    "description": "FERME NOUDEDJI est l'entreprise agricole fondée par Setonde Carole. Elle développe des activités de production maraîchère, de suivi de qualité et de commercialisation de récoltes fraîches au Bénin avec le support et la collaboration de Jonathan WOODS.",
+    "description": "FERME NOUDEDJI est l'entreprise agricole que j'ai fondée. J'y développe des activités de production maraîchère, de suivi de qualité et de commercialisation de récoltes fraîches au Bénin avec le support et la collaboration de Jonathan WOODS.",
     "contributionTitle": "Contribution entrepreneuriale",
     "contributions": [
       "Organisation et planification des activités de production maraîchère",
@@ -272,7 +272,7 @@
     "title": "Apprendre avec d'autres, adapter chez nous",
     "horti": {
       "tag": "Avec les Pays-Bas",
-      "title": "Horti Benin",
+      "title": "Horti Bénin",
       "points": [
         "Étude de marché sur les légumes au Nord et au Sud du Bénin",
         "Formation en horticulture hors-sol et en irrigation goutte-à-goutte",
@@ -306,7 +306,7 @@
     "title": "Certification participative SPG Bio",
     "roleTitle": "Rôle de Carole : animatrice SPG Bio",
     "roleText": "Carole intervient comme animatrice de la certification participative SPG Bio : elle sensibilise les producteurs aux principes de l'agriculture biologique, accompagne la mise en œuvre de pratiques agroécologiques et assure le suivi sur le terrain.",
-    "coopTitle": "Périmètre de la coopérative AGROECO & RENABIO",
+    "coopTitle": "Périmètre de la coopérative AGROECO et RENABIO",
     "coopText": "La certification s'inscrit dans le cadre du Système Participatif de Garantie (SPG) du réseau RENABIO Bénin, auprès des producteurs de la coopérative AGROECO à Ouèdo / Ahouansodja (commune d'Abomey-Calavi).",
     "cropsLabel": "Cultures concernées par le contrôle SPG",
     "crops": [
@@ -350,7 +350,7 @@
       },
       {
         "name": "Tomates en caisse",
-        "other": "Crated tomatoes",
+        "other": "Tomatoes in crates",
         "alt": "Caisse de tomates de différentes maturités"
       }
     ],
@@ -465,8 +465,8 @@
   "Footer": {
     "tagline": "Agronome · Entrepreneure agricole · Productrice maraîchère",
     "signature": "« Cultiver aujourd'hui, construire l'agriculture de demain. »",
-    "rights": "© 2026 Setonde Carole F. Alimagnidokpo - Tous droits réservés",
-    "credit": "réalisé par ASTUS WEB STUDIO",
+    "rights": "© 2026 Setonde Carole F. Alimagnidokpo - Tous droits réservés - réalisé par ASTUS WEB STUDIO",
+    "credit": "",
     "backToTop": "Retour en haut",
     "made": "Cultivé au Bénin",
     "followTitle": "Suivez-nous"

@@ -1,7 +1,7 @@
 
 # Portfolio — Carole Alimagnidokpo
 
-Site portfolio de **Carole Alimagnidokpo, agronome & productrice maraîchère bio** (Bénin), bilingue français / anglais.
+Site portfolio de **Carole ALIMAGNIDOKPO, agronome & productrice maraîchère bio** (Bénin), bilingue français / anglais.
 
 - Next.js 16 (App Router) · TypeScript · Tailwind CSS 4
 - Framer Motion (interface et intro SVG animée dessinée en code)

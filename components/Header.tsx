@@ -8,8 +8,6 @@ import { Link } from "@/i18n/navigation";
 const LINKS = [
   ["about", "#a-propos"],
   ["ferme", "#ferme-noudedji"],
-  ["journey", "#semis-recolte"],
-  ["skills", "#competences"],
   ["experience", "#parcours"],
   ["projects", "#projets"],
   ["harvests", "#recoltes"],
@@ -18,7 +16,6 @@ const LINKS = [
 export default function Header() {
   const t = useTranslations("Nav");
   const locale = useLocale();
-  const other = locale === "fr" ? "en" : "fr";
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const burgerRef = useRef<HTMLButtonElement>(null);
@@ -106,18 +103,31 @@ export default function Header() {
           </nav>
 
           <div className="flex items-center gap-2">
-            <Link
-              href="/"
-              locale={other}
-              className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-full px-3 text-sm font-semibold uppercase tracking-wider text-forest ring-1 ring-forest/25 transition hover:bg-forest hover:text-cream"
-              hrefLang={other}
-              lang={other}
-            >
-              <span aria-hidden className="text-ink/40">{locale}</span>
-              <span aria-hidden className="mx-1 text-ink/30">/</span>
-              <span>{other}</span>
-              <span className="sr-only"> — {t("switchTo")}</span>
-            </Link>
+            <nav aria-label={t("language")} className="flex items-center gap-1 text-sm font-semibold uppercase tracking-wider">
+              <Link
+                href="/"
+                locale="fr"
+                lang="fr"
+                hrefLang="fr"
+                title="Français"
+                aria-current={locale === "fr" ? "page" : undefined}
+                className={`inline-flex min-h-11 items-center rounded-full px-2.5 transition hover:bg-forest/10 ${locale === "fr" ? "text-forest underline decoration-lime decoration-2 underline-offset-4" : "text-ink/60 hover:text-forest"}`}
+              >
+                FR
+              </Link>
+              <span aria-hidden className="text-ink/30">|</span>
+              <Link
+                href="/"
+                locale="en"
+                lang="en"
+                hrefLang="en"
+                title="English"
+                aria-current={locale === "en" ? "page" : undefined}
+                className={`inline-flex min-h-11 items-center rounded-full px-2.5 transition hover:bg-forest/10 ${locale === "en" ? "text-forest underline decoration-lime decoration-2 underline-offset-4" : "text-ink/60 hover:text-forest"}`}
+              >
+                EN
+              </Link>
+            </nav>
             <a
               href="#contact"
               className="hidden min-h-11 items-center rounded-full bg-forest px-5 text-sm font-semibold text-cream transition hover:bg-forest-deep md:inline-flex"
@@ -157,7 +167,7 @@ export default function Header() {
             transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
           >
             <div className="flex items-center justify-between">
-              <span className="font-serif text-xl text-forest-deep">Setonde Carole F. Alimagnidokpo</span>
+              <span className="font-serif text-xl text-forest-deep">Setonde Carole F. ALIMAGNIDOKPO</span>
               <button
                 type="button"
                 className="inline-flex size-11 items-center justify-center rounded-full text-forest-deep ring-1 ring-forest/25"
@@ -174,7 +184,7 @@ export default function Header() {
             </div>
             <nav aria-label={t("mainNav")} className="mt-10 flex-1 overflow-y-auto">
               <ul className="space-y-1">
-                {[...LINKS, ["contact", "#contact"] as const].map(([key, href], i) => (
+                {LINKS.map(([key, href], i) => (
                   <motion.li
                     key={key}
                     initial={{ opacity: 0, y: 10 }}

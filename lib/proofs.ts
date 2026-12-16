@@ -31,8 +31,8 @@ export const PROOFS = {
       {
         src: "/images/proofs/spg-visite-terrain.webp",
         alt: {
-          fr: "Visite de parcelle avec des producteurs dans le cadre du suivi SPG Bio",
-          en: "Field visit with growers as part of SPG Bio follow-up",
+          fr: "Photo des animateurs SPG Bio",
+          en: "Photo of the SPG Bio facilitators",
         },
         caption: {
           fr: "Abomey-Calavi · Bénin — Visite de terrain et observation des pratiques",
@@ -53,7 +53,7 @@ export const PROOFS = {
     ],
   },
   hortiBenin: {
-    title: { fr: "Horti Benin", en: "Horti Benin" },
+    title: { fr: "Horti Bénin", en: "Horti Benin" },
     context: {
       fr: "Étude maraîchère et formation aux techniques horticoles adaptées au contexte béninois, avec des partenaires des Pays-Bas.",
       en: "Market-gardening research and training in horticultural techniques adapted to Benin, with partners from the Netherlands.",
@@ -77,7 +77,7 @@ export const PROOFS = {
           en: "Soilless vegetable growing presented during a Horti Benin activity",
         },
         caption: {
-          fr: "Horti Benin — Mise en pratique de techniques horticoles hors-sol",
+          fr: "Horti Bénin — Mise en pratique de techniques horticoles hors-sol",
           en: "Horti Benin — Hands-on soilless horticulture techniques",
         },
       },

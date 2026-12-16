@@ -1,8 +1,8 @@
 {
   "Meta": {
-    "title": "Setonde Carole F. Alimagnidokpo — Agronomist · Agricultural entrepreneur · Market gardener",
-    "description": "Setonde Carole F. Alimagnidokpo: agronomist, vegetable grower in Benin since 2020, president of the AGROECO cooperative, SPG Bio facilitator and co-founder of FERME NOUDEDJI.",
-    "ogAlt": "Setonde Carole F. Alimagnidokpo smiling among her crops in Benin"
+    "title": "Setonde Carole F. ALIMAGNIDOKPO — Agronomist · Agricultural entrepreneur · Market gardener",
+    "description": "Setonde Carole F. ALIMAGNIDOKPO: agronomist, vegetable grower in Benin since 2020, president of the AGROECO cooperative, SPG Bio facilitator and co-founder of FERME NOUDEDJI.",
+    "ogAlt": "Setonde Carole F. ALIMAGNIDOKPO smiling among her crops in Benin"
   },
   "Nav": {
     "home": "Home",
@@ -34,7 +34,7 @@
       "I harvest"
     ],
     "stepLabel": "Step {n} of 4",
-    "name": "Setonde Carole F. Alimagnidokpo",
+    "name": "Setonde Carole F. ALIMAGNIDOKPO",
     "role": "Agronomist · Agricultural entrepreneur · Market gardener",
     "discover": "Discover me",
     "enter": "Enter",
@@ -44,13 +44,13 @@
   "Hero": {
     "place": "Abomey-Calavi, Benin",
     "nameFirst": "Setonde Carole F.",
-    "nameLast": "Alimagnidokpo",
+    "nameLast": "ALIMAGNIDOKPO",
     "role": "Agronomist · Agricultural entrepreneur · Market gardener",
     "signature": "\"Cultivating today, building tomorrow's agriculture.\"",
     "lead": "An agronomist and market gardener in Benin since 2020, I support farmers towards organic practices and SPG Bio participatory certification, and co-lead the agricultural enterprise FERME NOUDEDJI.",
     "contact": "Get in touch",
     "cv": "Download my CV",
-    "photoAlt": "Setonde Carole F. Alimagnidokpo smiling among rows of staked vegetables, palm trees in the background",
+    "photoAlt": "Setonde Carole F. ALIMAGNIDOKPO smiling among rows of staked vegetables, palm trees in the background",
     "note": "at home, in the rows"
   },
   "About": {
@@ -64,11 +64,11 @@
     "dimensionsTitle": "Three complementary pillars",
     "dimensions": [
       {
-        "title": "Agronomic expertise & production",
+        "title": "Agronomic expertise and production",
         "text": "Degree in agronomy (2016) and hands-on market gardening since 2020, from nursery to harvest."
       },
       {
-        "title": "Organic farming & farmer support",
+        "title": "Organic farming and farmer support",
         "text": "Chairing AGROECO Benin and facilitating SPG Bio participatory certification with local growers."
       },
       {
@@ -102,9 +102,9 @@
   "Ferme": {
     "kicker": "Agricultural entrepreneurship",
     "title": "FERME NOUDEDJI",
-    "roleBadge": "Co-founder",
+    "roleBadge": "Founder",
     "subtitle": "Market gardening, value addition and commercialisation of farm produce",
-    "description": "FERME NOUDEDJI is the agricultural enterprise co-founded by Setonde Carole F. Alimagnidokpo. It focuses on vegetable production, crop quality management and marketing fresh harvests in Benin.",
+    "description": "FERME NOUDEDJI is the agricultural enterprise co-founded by Setonde Carole F. ALIMAGNIDOKPO. It focuses on vegetable production, crop quality management and marketing fresh harvests in Benin.",
     "contributionTitle": "Entrepreneurial contribution",
     "contributions": [
       "Planning and organising market-garden production activities",
@@ -113,7 +113,7 @@
     ],
     "separationNote": "This portfolio showcases Carole's personal agronomic, field and cooperative journey. The FERME NOUDEDJI online store is a separate commercial space.",
     "shopButton": "Visit the FERME NOUDEDJI store",
-    "shopPending": "Online store — Official link to be configured",
+    "shopPending": "Online store — Soon",
     "shopPendingHint": "The official e-commerce store address will be linked here as soon as it goes live.",
     "whatsappCta": "Message on WhatsApp",
     "photoAlt": "Setonde Carole F. Alimagnidokpo harvesting okra in the field"
@@ -306,7 +306,7 @@
     "title": "SPG Bio Participatory Certification",
     "roleTitle": "Carole's role: SPG Bio facilitator",
     "roleText": "Carole serves as a facilitator for SPG Bio participatory certification: she raises awareness of organic farming principles, supports growers in adopting agroecological practices and monitors field compliance.",
-    "coopTitle": "AGROECO cooperative & RENABIO scope",
+    "coopTitle": "AGROECO cooperative and RENABIO scope",
     "coopText": "This certification operates under the Participatory Guarantee System (SPG) of the RENABIO Benin network for growers in the AGROECO cooperative in Ouèdo / Ahouansodja (Abomey-Calavi).",
     "cropsLabel": "Crops covered by SPG inspection",
     "crops": [
@@ -349,7 +349,7 @@
         "alt": "Large basket of bright green curly parsley"
       },
       {
-        "name": "Crated tomatoes",
+        "name": "Tomatoes in crates",
         "other": "Tomates en caisse",
         "alt": "Crate of tomatoes at different stages of ripeness"
       }
@@ -375,7 +375,7 @@
     ]
   },
   "Info": {
-    "kicker": "Languages & details",
+    "kicker": "Languages and details",
     "title": "In short",
     "languagesTitle": "Languages",
     "languages": [
@@ -465,7 +465,7 @@
   "Footer": {
     "tagline": "Agronomist · Agricultural entrepreneur · Market gardener",
     "signature": "\"Cultivating today, building tomorrow's agriculture.\"",
-    "rights": "© 2026 Setonde Carole F. Alimagnidokpo",
+    "rights": "© 2026 Setonde Carole F. ALIMAGNIDOKPO",
     "credit": "Produced by ASTUS WEB STUDIO",
     "backToTop": "Back to top",
     "made": "Grown in Benin",

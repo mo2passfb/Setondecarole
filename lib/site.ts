@@ -1,10 +1,8 @@
+const PUBLIC_SITE_URL = "https://setondecarole.netlify.app";
+
+/** Always return the canonical public origin, including during local builds. */
 export function getSiteUrl(): URL {
-  const explicit = process.env.NEXT_PUBLIC_SITE_URL;
-  if (explicit) return new URL(explicit);
-  const vercel =
-    process.env.VERCEL_PROJECT_PRODUCTION_URL ?? process.env.VERCEL_URL;
-  if (vercel) return new URL(`https://${vercel}`);
-  return new URL("http://localhost:3000");
+  return new URL(PUBLIC_SITE_URL);
 }
 
 /**

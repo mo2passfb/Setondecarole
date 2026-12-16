@@ -23,7 +23,7 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-3">
               <SproutMark className="size-10 rounded-xl bg-cream p-1" />
-              <p className="font-serif text-2xl leading-tight">Carole Alimagnidokpo</p>
+              <p className="font-serif text-2xl leading-tight">Carole ALIMAGNIDOKPO</p>
             </div>
             <p className="mt-3 text-cream/85">{t("tagline")}</p>
             <p className="mt-2 font-hand text-xl text-lime">{t("signature")}</p>
@@ -36,8 +36,6 @@ export default function Footer() {
                 [
                   ["about", "#a-propos"],
                   ["ferme", "#ferme-noudedji"],
-                  ["journey", "#semis-recolte"],
-                  ["skills", "#competences"],
                   ["experience", "#parcours"],
                   ["projects", "#projets"],
                   ["harvests", "#recoltes"],
@@ -68,7 +66,7 @@ export default function Footer() {
                     rel="noopener noreferrer"
                     aria-label="TikTok"
                     title="TikTok"
-                    className="group relative grid size-12 place-items-center rounded-2xl bg-/10 text-forest-deep ring-1 ring-cream/25 transition duration-300 hover:-translate-y-0.5 hover:bg-[#000000] hover:text-white-600 hover:ring-forest/60"
+                    className="group relative grid size-12 place-items-center rounded-2xl bg-/10 text-forest-deep ring-1 ring-cream/25 transition duration-300 hover:-translate-y-0.5 hover:bg-[#000000] hover:text-white hover:ring-forest/60"
                   >
                     
                     <TikTokIcon className="relative size-5" />

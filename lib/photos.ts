@@ -1,10 +1,11 @@
 // Static imports give next/image the intrinsic size and a blur placeholder.
-import portrait from "@/public/images/carole-portrait-champ.jpeg";
+// `arrosage` is also the public Open Graph/Twitter share image.
 import arrosage from "@/public/images/carole-arrosage.jpg";
+import carole from "@/public/images/carole-2.webp";
 import gombo1 from "@/public/images/carole-recolte-gombo-1.jpg";
-import gombo2 from "@/public/images/carole-recolte-gombo-2.jpg";
+import gombo2 from "@/public/images/recolte-persil.jpg";
 import semences from "@/public/images/semences-bio.jpg";
-import semis1 from "@/public/images/semis-plateau-1.jpg";
+import semis1 from "@/public/images/semi-pepiniere-1.jpeg";
 import semis2 from "@/public/images/semis-plateau-2.jpg";
 import pepiniere from "@/public/images/plants-piment-pepiniere.jpg";
 import repique from "@/public/images/plant-piment-repique.jpg";
@@ -18,8 +19,9 @@ import mais from "@/public/images/mais2.jpg";
 import persil from "@/public/images/recolte-persil.jpg";
 
 export const photos = {
-  portrait,
+  portrait: arrosage,
   arrosage,
+  carole,
   gombo1,
   gombo2,
   semences,

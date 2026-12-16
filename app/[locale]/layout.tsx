@@ -45,26 +45,26 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Meta" });
   return {
-    metadataBase: getSiteUrl(),
+    metadataBase: new URL("https://setondecarole.netlify.app"),
     title: t("title"),
     description: t("description"),
     alternates: {
       canonical: `/${locale}`,
-      languages: { fr: "/fr", en: "/en", "x-default": "/fr" },
+      languages: { fr: "/fr", en: "/en" },
     },
     openGraph: {
       type: "profile",
       title: t("title"),
       description: t("description"),
-      url: `/${locale}`,
-      siteName: "Setonde Carole F. Alimagnidokpo",
+      url: new URL(`/${locale}`, "https://setondecarole.netlify.app"),
+      siteName: "Setonde Carole F. ALIMAGNIDOKPO",
       locale: locale === "fr" ? "fr_FR" : "en_GB",
       alternateLocale: locale === "fr" ? ["en_GB"] : ["fr_FR"],
       images: [
         {
-          url: photos.portrait.src,
-          width: photos.portrait.width,
-          height: photos.portrait.height,
+          url: "https://setondecarole.netlify.app/images/carole-arrosage.jpg",
+          width: photos.arrosage.width,
+          height: photos.arrosage.height,
           alt: t("ogAlt"),
         },
       ],
@@ -73,7 +73,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: t("title"),
       description: t("description"),
-      images: [photos.portrait.src],
+      images: ["https://setondecarole.netlify.app/images/carole-arrosage.jpg"],
     },
   };
 }

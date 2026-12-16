@@ -109,7 +109,7 @@ export default function FermeNoudedji() {
             <div className="rounded-[32px_10px_32px_10px] bg-paper p-3 shadow-[0_24px_50px_-28px_rgba(31,42,34,0.5)] ring-1 ring-ink/10">
               <GrowReveal className="aspect-[4/5] overflow-hidden rounded-[24px_6px_24px_6px]">
                 <Image
-                  src={photos.gombo1}
+                  src={photos.carole}
                   alt={t("photoAlt")}
                   placeholder="blur"
                   sizes="(min-width: 1024px) 38vw, 85vw"
